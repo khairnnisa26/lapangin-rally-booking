@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The whole app is one self-contained file, `public/lapangin.html` (HTML, CSS and JS inline, in-memory data, no backend); `src/routes/index.tsx` only frames it. Why: the user asked for a single-file app, so features go in that file, not in React routes.
